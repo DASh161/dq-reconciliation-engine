@@ -1,0 +1,9 @@
+﻿__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+data/warehouse.duckdb
+data/warehouse.duckdb.wal
+data/raw/*.csv
+.DS_Store
